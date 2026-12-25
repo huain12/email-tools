@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Email Header Analyzer — Parse Headers, SPF DKIM DMARC</title>
+<meta name="description" content="Paste raw email headers to see From, To, Subject, Date, Message-ID, the Received delivery path and reported SPF, DKIM and DMARC results. Private and free.">
+<link rel="canonical" href="https://huain12.github.io/email-tools/email-header-analyzer/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Email Header Analyzer — Parse Headers, SPF DKIM DMARC">
+<meta property="og:description" content="Paste raw email headers to see From, To, Subject, Date, Message-ID, the Received delivery path and reported SPF, DKIM and DMARC results. Private and free.">
+<meta property="og:url" content="https://huain12.github.io/email-tools/email-header-analyzer/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Email Header Analyzer — Parse Headers, SPF DKIM DMARC">
+<meta name="twitter:description" content="Paste raw email headers to see From, To, Subject, Date, Message-ID, the Received delivery path and reported SPF, DKIM and DMARC results. Private and free.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Email Header Analyzer", "url": "https://huain12.github.io/email-tools/email-header-analyzer/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Paste raw email headers to see From, To, Subject, Date, Message-ID, the Received delivery path and reported SPF, DKIM and DMARC results. Private and free."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://huain12.github.io/email-tools/"}, {"@type": "ListItem", "position": 2, "name": "Email Header Analyzer", "item": "https://huain12.github.io/email-tools/email-header-analyzer/"}]}]}</script>
+</head><body data-tool="email-header-analyzer">
+<header class="site"><div class="wrap nav">
+<a class="logo" href="../index.html"><span class="mark" aria-hidden="true">✉️</span>Email Tools Hub</a>
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+<nav id="mainNav" aria-label="Main">
+<a href="../index.html">All Tools</a>
+<a href="../about.html">About</a>
+<a href="../faq.html">FAQ</a>
+<a href="../contact.html">Contact</a>
+<button class="icon-btn theme-btn" id="themeBtn" aria-label="Toggle dark mode">🌓</button>
+</nav></div></header><main class="wrap">
+<p class="crumbs"><a href="../index.html">Home</a> › Email Header Analyzer</p>
+<h1 class="page">🔍 Email Header Analyzer</h1>
+<p class="lead">Raw email headers tell the story of a message: who sent it, which servers handled it, and what authentication checks reported. Paste the headers here to read them in plain form — sender, recipient, subject, date, Message-ID, the Received chain in delivery order, and the SPF, DKIM and DMARC results recorded in the headers.</p>
+<div class="ad-slot" data-ad-slot="1" aria-label="Advertisement"></div>
+<section class="panel" aria-label="Email Header Analyzer tool"><label for="input">Paste raw email headers</label>
+<textarea id="input" placeholder="From: Sender &lt;sender@example.com&gt;&#10;To: you@example.com&#10;Subject: Hello&#10;Date: ...&#10;Received: from ...&#10;Authentication-Results: ... spf=pass dkim=pass dmarc=pass"></textarea>
+<div class="btns"><button class="btn" id="run">Analyze Headers</button>
+<button class="btn secondary" id="copy">Copy Report</button>
+<button class="btn secondary" id="clear">Clear</button></div>
+<p class="note">SPF, DKIM and DMARC values shown are the results <strong>reported in the headers</strong> by the receiving server — they are not independently verified here. Headers are parsed locally and never uploaded.</p>
+<div class="result" id="output" aria-label="Header analysis"></div></section>
+<div class="ad-slot" data-ad-slot="2" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="3" aria-label="Advertisement"></div>
+<section class="panel"><h2>How to use the Email Header Analyzer</h2>
+<ol><li>In your email app, open the message source / original headers view and copy the header block.</li><li>Paste it into the box above.</li><li>Click Analyze Headers to see the parsed fields and delivery path.</li><li>Copy the report if you need to share it with support.</li></ol>
+<p class="note">Everything runs locally in your browser — your input is not uploaded to a server.</p></section>
+<div class="ad-slot" data-ad-slot="4" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="5" aria-label="Advertisement"></div>
+<section class="panel"><h2>Email Header Analyzer FAQs</h2>
+<details><summary>Where do I find raw headers?</summary><p>In Gmail: open the message → three-dot menu → Show original. In Outlook: File → Properties → Internet headers. Other apps have a similar &#x27;view source&#x27; option.</p></details><details><summary>Are SPF/DKIM/DMARC results verified here?</summary><p>No. This tool reports what the receiving server already wrote into the Authentication-Results header. It does not independently verify authentication.</p></details><details><summary>Are my headers uploaded?</summary><p>No. Parsing happens locally in your browser; headers often contain private addresses, so they never leave your device.</p></details>
+</section>
+<div class="ad-slot" data-ad-slot="6" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="7" aria-label="Advertisement"></div>
+<h2>Related Tools</h2>
+<div class="grid"><a class="card" data-tool-card href="../email-extractor/">
+<span class="ic" style="background:#6d28d9" aria-hidden="true">📥</span>
+<h3>Email Extractor</h3><p>Free email extractor: paste text or upload a TXT/CSV file to extract email addresses, remove duplicates, sort A-Z or Z-A, then copy or download as TXT or CSV.</p></a><a class="card" data-tool-card href="../email-validator/">
+<span class="ic" style="background:#15803d" aria-hidden="true">✅</span>
+<h3>Email Format Validator</h3><p>Validate single or multiple email addresses for correct format.</p></a><a class="card" data-tool-card href="../email-signature-generator/">
+<span class="ic" style="background:#2563eb" aria-hidden="true">✍️</span>
+<h3>Email Signature Generator</h3><p>Create a professional email signature with 10 templates, live preview, logo, social links and custom colors.</p></a></div>
+<div class="ad-slot" data-ad-slot="8" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="9" aria-label="Advertisement"></div>
+<div class="ad-slot" data-ad-slot="10" aria-label="Advertisement"></div>
+</main><footer class="site"><div class="wrap">
+<div class="cols"><a href="../email-extractor/">Email Extractor</a><a href="../email-validator/">Email Format Validator</a><a href="../email-signature-generator/">Email Signature Generator</a><a href="../email-template-builder/">Email Template Builder</a><a href="../email-subject-generator/">Email Subject Line Generator</a><a href="../email-obfuscator/">Email Obfuscator</a><a href="../email-header-analyzer/">Email Header Analyzer</a><a href="../gmail-dot-generator/">Gmail Dot Generator</a><a href="../eml-to-text/">EML to Text Converter</a></div>
+<div class="cols" style="margin-top:14px">
+<a href="../about.html">About</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../contact.html">Contact</a><a href="../faq.html">FAQ</a>
+</div>
+<p>© 2026 Email Tools Hub. All tools run locally in your browser — your email data is not uploaded to our servers. This site shows third-party advertisements (Adsterra).</p>
+</div></footer>
+<script src="../assets/ads-config.js" defer></script>
+<script src="../assets/app.js" defer></script>
+</body></html>
